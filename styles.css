@@ -29,9 +29,11 @@ body {
 }
 
 .container {
-    height:100vh;
-    display: grid;
-    grid-template-columns: 50% 50%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
 }
 
 .container__botao {
@@ -80,7 +82,7 @@ body {
     font-weight: 700;
     font-size: 48px;
     color: var(--branco-principal);
-    margin-bottom: 0,1em;
+    margin-bottom: 0.1em;
 }
 
 .descricao__texto {
